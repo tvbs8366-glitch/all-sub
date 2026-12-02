@@ -1,6 +1,6 @@
 # Free Proxy Airport — 单独订阅（没有并进 all-sub）
 # 来源：https://github.com/sunmiao4458/free-proxy-airport
-# 上游每半小时自动更新；这份是 2026-12-02 快照，想刷新时再说一声
+# 上游每半小时自动更新；这份每天自动刷新一次
 # 注意：免费公开节点，安全没保障，重要账号、支付信息别走它
 #
 mixed-port: 7890
