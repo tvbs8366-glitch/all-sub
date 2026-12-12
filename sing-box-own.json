@@ -1,0 +1,104 @@
+{
+  "log": {
+    "level": "info"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "vless",
+      "tag": "Cloudzy-SG-Reality",
+      "server": "144.172.85.49",
+      "server_port": 443,
+      "uuid": "3efb8794-e226-4e87-a3df-0eddf5f5b17d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.detik.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "WIKmOcu_tNikVLZV7JEId9MpXr3bu94s38C_1pUbZz8",
+          "short_id": "c76239986946076a"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "Cloudzy-WS",
+      "server": "cloudzy.tvbs747.eu.cc",
+      "server_port": 443,
+      "uuid": "3efb8794-e226-4e87-a3df-0eddf5f5b17d",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudzy.tvbs747.eu.cc",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "ASCS-1",
+      "server": "2600:70ff:b8c1:1::55b",
+      "server_port": 8443,
+      "uuid": "5c48ad3f-6e3e-4277-835e-6a060c07ca4d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "E7luWxpqTm3eE49nfKUqUBsheBKPaJ65Hqbht5-qxk0",
+          "short_id": "5d45e5408f51a56f"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "ASCS-2",
+      "server": "2600:70ff:b8c1:1::55a",
+      "server_port": 8444,
+      "uuid": "034e3a16-7731-41f0-89ec-3574f68031db",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "PRL4Q9BDn7oypfU30QwpqeDKybDiAAIxviTBDXmNXG4",
+          "short_id": "e074845be3721e3f"
+        }
+      }
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "final": "Cloudzy-SG-Reality"
+  }
+}
